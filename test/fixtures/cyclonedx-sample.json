@@ -1,0 +1,23 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "components": [
+    {
+      "type": "library",
+      "name": "lodash",
+      "version": "4.17.15",
+      "purl": "pkg:npm/lodash@4.17.15"
+    },
+    {
+      "type": "library",
+      "name": "requests",
+      "version": "2.6.0",
+      "purl": "pkg:pypi/requests@2.6.0"
+    },
+    {
+      "type": "library",
+      "name": "mystery-binary",
+      "version": "1.0.0"
+    }
+  ]
+}

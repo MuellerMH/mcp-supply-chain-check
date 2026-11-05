@@ -1,0 +1,39 @@
+{
+  "name": "mcp-supply-chain-check",
+  "version": "0.1.0",
+  "description": "MCP-Server für Coding-Agenten: Supply-Chain-/SBOM-Sicherheitscheck für Projektabhängigkeiten gegen die öffentliche OSV.dev-Advisory-Datenbank.",
+  "license": "MIT",
+  "author": "GitSecOps / MHM Digitale Lösungen UG",
+  "homepage": "https://gitsecops.de",
+  "bin": {
+    "mcp-supply-chain-check": "bin/mcp-supply-chain-check.js"
+  },
+  "main": "src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "supply-chain-security",
+    "sbom",
+    "osv",
+    "cyclonedx",
+    "spdx",
+    "claude-code"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}

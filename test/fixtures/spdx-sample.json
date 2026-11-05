@@ -1,0 +1,21 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "name": "beispiel-sbom",
+  "packages": [
+    {
+      "name": "lodash",
+      "versionInfo": "4.17.15",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash@4.17.15"
+        }
+      ]
+    },
+    {
+      "name": "mystery-package",
+      "versionInfo": "9.9.9"
+    }
+  ]
+}
